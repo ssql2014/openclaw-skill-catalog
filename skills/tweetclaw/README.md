@@ -6,8 +6,8 @@ OpenClaw skill and plugin for X/Twitter automation: search tweets, search tweet 
 ## Source
 - Repo: https://github.com/Xquik-dev/tweetclaw
 - Skill: https://skills.sh/xquik-dev/tweetclaw
-- npm: https://www.npmjs.com/package/@xquik/tweetclaw
-- ClawHub plugin: https://clawhub.ai/kriptoburak/xquik-tweetclaw
+- npm: https://www.npmjs.com/package/@xquik/tweetclaw (`@xquik/tweetclaw@1.6.31`)
+- ClawHub plugin: https://clawhub.ai/plugins/@xquik/tweetclaw
 
 ## Targets
 - [x] OpenClaw agents
@@ -24,6 +24,9 @@ OpenClaw skill and plugin for X/Twitter automation: search tweets, search tweet 
 1. `openclaw plugins install @xquik/tweetclaw`
 2. Set the Xquik API key in local OpenClaw configuration or environment.
 3. Keep credentials out of git history and shared logs.
+
+The OpenClaw install command uses the official npm package. ClawHub is the
+discovery page while npm is the canonical install source.
 
 ## Verify
 - `openclaw plugins list` includes `@xquik/tweetclaw`
