@@ -7,6 +7,7 @@ Skill catalog for OpenClaw agents. Skills are auto-installed via `sync-skills.sh
 | Skill | Description | Status |
 |-------|-------------|--------|
 | [rtk](skills/rtk/) | Token-optimized CLI proxy, 减少 60-90% token 消耗 | ✅ |
+| [tweetclaw](skills/tweetclaw/) | X/Twitter automation skill + OpenClaw plugin，支持 tweet/reply 搜索、粉丝导出、用户查询、监控、webhook、抽奖与审批后发帖 | ✅ |
 
 ## How It Works
 
